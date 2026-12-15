@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chiffres clés — LIL SUN | DJ Strasbourg</title>
+<meta name="claude:search" content="Page chiffres du presskit d'un DJ : compteurs animés de soirées, événements sold-out et dates marquantes. Style sombre façon club, grands chiffres et accents orange. Partie d'un EPK de DJ.">
+<meta name="description" content="Les chiffres clés de LIL SUN : +500 soirées, +100 événements sold-out, résident de La Salamandre (Strasbourg), 2× Main Room du Gianpula à Malte.">
+<meta name="theme-color" content="#0b0908">
+<!-- ✏️ À REMPLACER quand le site aura son nom de domaine -->
+<link rel="canonical" href="https://lilsun.pro/chiffres.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chiffres clés — LIL SUN">
+<meta property="og:description" content="+500 soirées, +100 événements sold-out, résident de La Salamandre, 2× Main Room du Gianpula (Malte).">
+<!-- ✏️ Image de partage (1200×630) : adapter le domaine quand le site sera en ligne -->
+<meta property="og:image" content="https://lilsun.pro/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LIL SUN, DJ open format à Strasbourg, aux platines">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="img/logo.png" alt="LIL SUN, retour à l'accueil" width="813" height="345"></a>
+    <nav class="nav" aria-label="Sections du press kit">
+      <ul>
+        <li><a href="index.html#bio">Biographie</a></li>
+        <li><a href="residence.html">Résidence</a></li>
+        <li><a href="chiffres.html" aria-current="page">Chiffres</a></li>
+        <li><a href="production.html">Production</a></li>
+        <li><a href="malte.html">Malte</a></li>
+        <li><a href="index.html#lieux">Lieux</a></li>
+        <li><a href="index.html#medias">Médias</a></li>
+      </ul>
+    </nav>
+    <a class="btn hot" href="index.html#booking">Booking</a>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="band stats-band subpage" aria-labelledby="h-stats">
+  <div class="wrap">
+    <a class="back" href="index.html">← Retour à l'accueil</a>
+    <span class="kicker">Career highlights</span>
+    <h1 id="h-stats" class="rv">En pleine ascension</h1>
+    <div class="big-stats" id="big-stats"></div>
+    <div class="small-stats" id="small-stats"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="margin:0">© 2026 LIL SUN — DJ open format, Strasbourg · <a href="index.html">Accueil</a> · <a href="index.html#booking">Booking</a></p>
+    <!-- ✏️ Réseaux sociaux : mêmes liens que DATA.socials sur l'accueil -->
+    <ul aria-label="Réseaux sociaux">
+      <li><a href="https://www.instagram.com/lil.ssuunn/">Instagram <span class="sr">@lil.ssuunn</span></a></li>
+      <li><a href="https://www.tiktok.com/@lil_sun.ga">TikTok <span class="sr">@lil_sun.ga</span></a></li>
+      <li><a href="https://soundcloud.com/lilsun228">SoundCloud <span class="sr">LIL SUN</span></a></li>
+      <li><a href="https://www.youtube.com/@mcnonojunior974">YouTube <span class="sr">Mixlakaz TV</span></a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+{
+/* ✏️ CHIFFRES — modifiez ici les valeurs */
+const DATA = {
+  bigStats: [
+    { to:19,  pre:"",  suf:"",  label:"ans",                     sub:"et déjà résident d'un club de 1 200 places" },
+    { to:500, pre:"+", suf:"",  label:"soirées",                 sub:"en DJ ou speaker" },
+    { to:100, pre:"+", suf:"",  label:"événements sold-out",     sub:"auxquels il a participé" },
+    { to:2,   pre:"",  suf:"×", label:"Main Room — Gianpula",    sub:"Malte, peak time, jauge ~3 500" }
+  ],
+  smallStats: [
+    { to:3,   pre:"",  suf:"",  label:"soirs par semaine",      sub:"jeudi → samedi" },
+    { to:2,   pre:"",  suf:"",  label:"ans de résidence",        sub:"depuis octobre 2024" },
+    { to:1000,pre:"~", suf:"",  label:"personnes — Nwarland",    sub:"premier festival" },
+    { to:118, pre:"",  suf:"K", label:"vues Instagram",          sub:"sur 30 jours" } // ✏️ à mettre à jour
+  ]
+};
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+const fmt = n => n.toLocaleString('fr-FR').replace(/\s/g, '\u00a0');
+const stat = s => `<div class="stat rv"><span class="sr">${esc(s.pre+fmt(s.to)+s.suf+' '+s.label)}</span>
+  <span class="stat-n" aria-hidden="true" data-to="${s.to}" data-pre="${esc(s.pre)}" data-suf="${esc(s.suf)}">${esc(s.pre+fmt(s.to)+s.suf)}</span>
+  <span class="stat-l" aria-hidden="true">${esc(s.label)}</span><span class="stat-s">${esc(s.sub)}</span></div>`;
+
+$('big-stats').innerHTML = DATA.bigStats.map(stat).join('');
+$('small-stats').innerHTML = DATA.smallStats.map(stat).join('');
+
+/* Apparitions au scroll + chiffres qui défilent */
+{
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const count = el => {
+    const to = +el.dataset.to, pre = el.dataset.pre, suf = el.dataset.suf, t0 = performance.now(), d = 1300;
+    const tick = t => { const k = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = pre + fmt(Math.round(to * e)) + suf; if (k < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  };
+  const items = document.querySelectorAll('.rv');
+  if (reduce || !('IntersectionObserver' in window)) { items.forEach(el => el.classList.add('in')); }
+  else {
+    const io = new IntersectionObserver(es => es.forEach(en => {
+      if (!en.isIntersecting) return;
+      en.target.classList.add('in');
+      en.target.querySelectorAll('.stat-n[data-to]').forEach(count);
+      io.unobserve(en.target);
+    }), { threshold: .15, rootMargin: '0px 0px -40px 0px' });
+    items.forEach(el => io.observe(el));
+  }
+}
+}
+</script>
+</body>
+</html>

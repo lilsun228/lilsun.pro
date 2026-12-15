@@ -1,0 +1,58 @@
+# Espace admin du presskit LIL SUN
+# ✏️ À FAIRE UNE FOIS : remplacez VOTRE-COMPTE-GITHUB/NOM-DU-DEPOT par votre dépôt GitHub (ex. lilsun/presskit).
+backend:
+  name: github
+  repo: VOTRE-COMPTE-GITHUB/NOM-DU-DEPOT
+  branch: main
+  commit_messages:
+    update: "Programme : mise à jour"
+
+locale: fr
+
+# Les flyers envoyés depuis l'admin sont rangés ici
+media_folder: img/flyers
+public_folder: img/flyers
+
+collections:
+  - name: programme
+    label: Programme des soirées
+    description: "Une soirée s'affiche sur le site du lundi au dimanche de sa semaine, puis disparaît automatiquement le lundi suivant. Vous pouvez préparer plusieurs semaines à l'avance."
+    editor:
+      preview: false
+    files:
+      - name: agenda
+        label: Mes soirées
+        file: data/agenda.json
+        format: json
+        fields:
+          - name: soirees
+            label: Soirées
+            label_singular: soirée
+            widget: list
+            summary: "{{fields.date}} — {{fields.name}}"
+            fields:
+              - name: date
+                label: Date
+                widget: datetime
+                format: YYYY-MM-DD
+                date_format: DD/MM/YYYY
+                time_format: false
+                picker_utc: true
+              - name: name
+                label: Nom de la soirée
+                widget: string
+              - name: lieu
+                label: Lieu
+                widget: string
+                default: La Salamandre
+                required: false
+              - name: heure
+                label: Horaire
+                widget: string
+                required: false
+                hint: "Exemple : dès 23h, ou 23h – 5h"
+              - name: flyer
+                label: Flyer
+                widget: image
+                required: false
+                hint: "Format story (vertical) conseillé."

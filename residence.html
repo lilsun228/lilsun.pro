@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Résidence La Salamandre — LIL SUN | DJ Strasbourg</title>
+<meta name="claude:search" content="Page résidence du presskit d'un DJ à La Salamandre, avec le programme des soirées de la semaine en flyers. Style sombre façon club, accents orange. Partie d'un EPK de DJ.">
+<meta name="description" content="LIL SUN, DJ et speaker résident de La Salamandre (Strasbourg) depuis octobre 2024, du jeudi au samedi. Programme de la semaine et chiffres de la résidence.">
+<meta name="theme-color" content="#0b0908">
+<!-- ✏️ À REMPLACER quand le site aura son nom de domaine -->
+<link rel="canonical" href="https://lilsun.pro/residence.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Résidence La Salamandre — LIL SUN">
+<meta property="og:description" content="DJ et speaker résident de La Salamandre (Strasbourg), du jeudi au samedi. Programme de la semaine.">
+<!-- ✏️ Image de partage (1200×630) : adapter le domaine quand le site sera en ligne -->
+<meta property="og:image" content="https://lilsun.pro/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LIL SUN, DJ open format à Strasbourg, aux platines">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="img/logo.png" alt="LIL SUN, retour à l'accueil" width="813" height="345"></a>
+    <nav class="nav" aria-label="Sections du press kit">
+      <ul>
+        <li><a href="index.html#bio">Biographie</a></li>
+        <li><a href="residence.html" aria-current="page">Résidence</a></li>
+        <li><a href="chiffres.html">Chiffres</a></li>
+        <li><a href="production.html">Production</a></li>
+        <li><a href="malte.html">Malte</a></li>
+        <li><a href="index.html#lieux">Lieux</a></li>
+        <li><a href="index.html#medias">Médias</a></li>
+      </ul>
+    </nav>
+    <a class="btn hot" href="index.html#booking">Booking</a>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="band res subpage" id="residence" aria-labelledby="h-res">
+  <div class="wrap">
+    <a class="back" href="index.html">← Retour à l'accueil</a>
+    <span class="kicker">Résidence</span>
+    <h1 id="h-res" class="rv">La Salamandre, Strasbourg</h1>
+    <p class="lead rv" style="margin-top:20px">DJ et speaker résident depuis octobre 2024, du jeudi au samedi. Une liberté artistique totale, à une condition : tenir la foule de 23h à 5h.</p>
+    <div class="res-grid">
+      <dl class="res-facts rv" id="res-facts"></dl>
+      <div class="rv">
+        <h3 style="font-size:22px;margin-bottom:8px">Ce que la résidence lui a appris</h3>
+        <ul class="learned" id="learned"></ul>
+        <p class="small" style="margin-top:16px">Proche de la direction artistique du club, il participe aussi à la communication et apparaît dans les vidéos teasing des soirées.</p>
+      </div>
+      <figure class="photo res-photo rv"><img src="img/salamandre.jpg" alt="LIL SUN, micro à la main, dans le cadre « couverture de magazine » de La Salamandre, photo noir et blanc" width="1069" height="1600" loading="lazy"></figure>
+    </div>
+
+    <!-- ✏️ PROGRAMME DE LA SEMAINE : se gère depuis l espace admin (/admin), données dans data/agenda.json. Rien à modifier ici. -->
+    <div class="agenda rv" aria-labelledby="h-agenda">
+      <div class="agenda-head">
+        <h3 id="h-agenda">Programme de la semaine</h3>
+        <span class="agenda-range" id="agenda-range"></span>
+      </div>
+      <div id="agenda"></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="margin:0">© 2026 LIL SUN — DJ open format, Strasbourg · <a href="index.html">Accueil</a> · <a href="index.html#booking">Booking</a></p>
+    <!-- ✏️ Réseaux sociaux : mêmes liens que DATA.socials sur l'accueil -->
+    <ul aria-label="Réseaux sociaux">
+      <li><a href="https://www.instagram.com/lil.ssuunn/">Instagram <span class="sr">@lil.ssuunn</span></a></li>
+      <li><a href="https://www.tiktok.com/@lil_sun.ga">TikTok <span class="sr">@lil_sun.ga</span></a></li>
+      <li><a href="https://soundcloud.com/lilsun228">SoundCloud <span class="sr">LIL SUN</span></a></li>
+      <li><a href="https://www.youtube.com/@mcnonojunior974">YouTube <span class="sr">Mixlakaz TV</span></a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+{
+const DATA = {
+  /* ✏️ PROGRAMME DE LA SEMAINE
+     Il se gère depuis l'espace admin (votresite.com/admin) et il est enregistré dans data/agenda.json.
+     La liste ci-dessous ne sert que de secours si ce fichier ne peut pas être lu. */
+  agenda: [],
+  residency: [
+    ["Depuis","Oct. 2024"],["Rythme","Jeu → Sam"],["Soirées","+500"],["Sold-out","+100"],
+    ["Capacité","1 200"],["Moyenne","~600 / soir"],["Public","18–26 ans"],["Horaires","23h → 5h"]
+  ],
+  learned: ["Tenir un dancefloor pendant plusieurs heures","Lire une salle et s'adapter vite","Gérer des publics différents","Construire une vraie progression musicale","Prendre le micro et animer","Gérer les soirs de très forte affluence"],
+};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+$('res-facts').innerHTML = DATA.residency.map(([k,v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('');
+$('learned').innerHTML = DATA.learned.map(l => `<li>${esc(l)}</li>`).join('');
+
+/* Programme de la semaine : lu dans data/agenda.json (géré depuis /admin).
+   Visible du lundi au dimanche de sa semaine, effacé automatiquement le lundi suivant (heure de Paris). */
+{
+  const TZ = 'Europe/Paris';
+  const iso = d => d.toISOString().slice(0, 10);
+  const today = new Date().toLocaleDateString('sv-SE', { timeZone: TZ }); // AAAA-MM-JJ à Paris
+  const t = new Date(today + 'T12:00:00Z');
+  const mon = new Date(t); mon.setUTCDate(t.getUTCDate() - (t.getUTCDay() + 6) % 7);
+  const sun = new Date(mon); sun.setUTCDate(mon.getUTCDate() + 6);
+  const from = iso(mon), to = iso(sun);
+  const label = (d, o) => new Date(d + 'T12:00:00Z').toLocaleDateString('fr-FR', Object.assign({ timeZone: 'UTC' }, o));
+  const cap = x => x.charAt(0).toUpperCase() + x.slice(1);
+  const ig = 'https://www.instagram.com/lil.ssuunn/';
+  const okDate = d => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}/.test(d);
+  const okSrc = u => typeof u === 'string' && u.trim() !== '' && !/^\s*(javascript|data):/i.test(u);
+  $('agenda-range').textContent = 'Du ' + label(from, { day: 'numeric', month: 'long' }) + ' au ' + label(to, { day: 'numeric', month: 'long' });
+  const render = list => {
+    const week = list.filter(e => e && okDate(e.date) && e.name)
+      .map(e => Object.assign({}, e, { date: e.date.slice(0, 10) }))
+      .filter(e => e.date >= from && e.date <= to)
+      .sort((a, b) => a.date.localeCompare(b.date));
+    $('agenda').innerHTML = week.length
+      ? `<ul class="agenda-grid">${week.map(e => `<li class="flyer${e.date < today ? ' past' : ''}">
+          ${okSrc(e.flyer) ? `<img src="${esc(e.flyer)}" alt="Flyer de la soirée ${esc(e.name)}" loading="lazy">` : ''}
+          <span class="when">${esc(cap(label(e.date, { weekday: 'long', day: 'numeric', month: 'long' })))}${e.heure ? ' · <span>' + esc(e.heure) + '</span>' : ''}</span>
+          <span class="what">${esc(e.name)}</span>
+          <span class="where">${esc(e.lieu || 'La Salamandre')}${e.date < today ? ' · passée' : ''}</span></li>`).join('')}</ul>`
+      : `<p class="agenda-empty">Résident du jeudi au samedi à La Salamandre. Les prochaines dates sont annoncées sur <a href="${esc(ig)}">Instagram</a>.</p>`;
+  };
+  render(DATA.agenda || []);
+  fetch('data/agenda.json', { cache: 'no-store' })
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(j => render(Array.isArray(j && j.soirees) ? j.soirees : []))
+    .catch(() => {});
+}
+
+/* Apparitions au scroll */
+{
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const items = document.querySelectorAll('.rv');
+  if (reduce || !('IntersectionObserver' in window)) { items.forEach(el => el.classList.add('in')); }
+  else {
+    const io = new IntersectionObserver(es => es.forEach(en => {
+      if (!en.isIntersecting) return;
+      en.target.classList.add('in');
+      io.unobserve(en.target);
+    }), { threshold: .15, rootMargin: '0px 0px -40px 0px' });
+    items.forEach(el => io.observe(el));
+  }
+}
+}
+</script>
+</body>
+</html>
