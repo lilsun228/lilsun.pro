@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /GUIDE-ADMIN.md
+
+Sitemap: https://lilsun.pro/sitemap.xml

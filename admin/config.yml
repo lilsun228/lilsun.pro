@@ -1,8 +1,7 @@
 # Espace admin du presskit LIL SUN
-# ✏️ À FAIRE UNE FOIS : remplacez VOTRE-COMPTE-GITHUB/NOM-DU-DEPOT par votre dépôt GitHub (ex. lilsun/presskit).
 backend:
   name: github
-  repo: VOTRE-COMPTE-GITHUB/NOM-DU-DEPOT
+  repo: lilsun228/lilsun.pro
   branch: main
   commit_messages:
     update: "Programme : mise à jour"
