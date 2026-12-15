@@ -6,6 +6,34 @@
       "lieu": "La Salamandre",
       "heure": "dès 23h",
       "flyer": "img/flyers/2026-12-03-affluence.jpg"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "Gala",
+      "lieu": "La Salamandre",
+      "heure": "23h - 5h",
+      "flyer": "/img/flyers/IMG_8557.jpeg"
+    },
+    {
+      "date": "2026-12-17",
+      "name": "Dovibe",
+      "lieu": "La Salamandre",
+      "heure": "23h-6h",
+      "flyer": "/img/flyers/IMG_8556.jpeg"
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Showcase Konieur",
+      "lieu": "La Salamandre",
+      "heure": "23h",
+      "flyer": ""
+    },
+    {
+      "date": "2026-12-19",
+      "name": "Allô Doudou",
+      "lieu": "La Salamandre",
+      "heure": "23h",
+      "flyer": ""
     }
   ]
 }
