@@ -34,6 +34,13 @@
       "lieu": "La Salamandre",
       "heure": "23h",
       "flyer": "/img/flyers/IMG_8558.jpeg"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "New year",
+      "lieu": "La Salamandre",
+      "heure": "Dès 22h",
+      "flyer": "/img/flyers/IMG_8633.jpeg"
     }
   ]
 }
